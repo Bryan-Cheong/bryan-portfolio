@@ -167,7 +167,7 @@
     <!-- Call-to-Action Buttons -->
     <div class={`flex flex-wrap gap-[clamp(0.75rem,2vw,1rem)] justify-start mt-[clamp(0.5rem,1vw,0.75rem)] intro-entrance intro-entrance-3 ${isPageLoaded ? 'loaded' : ''}`}>
       <Button 
-        href="mailto:wei.cheong24@imperial.ac.uk"
+        href="mailto:bryancwxuan@gmail.com"
         variant="secondary"
         icon="fa-regular fa-envelope text-sm"
       >

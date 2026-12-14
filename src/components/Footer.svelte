@@ -16,8 +16,8 @@
       <div class="flex items-center gap-2">
         <i class="fa-regular fa-envelope text-[var(--color-accent)] w-5"></i>
         <UnderLineLink 
-          href="mailto:wei.cheong24@imperial.ac.uk"
-          text="wei.cheong24@imperial.ac.uk"
+          href="mailto:bryancwxuan@gmail.com"
+          text="bryancwxuan@gmail.com"
         />
       </div>
       
